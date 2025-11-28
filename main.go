@@ -116,3 +116,4 @@ func dbConnect() (db *sql.DB) {
 	fmt.Fprintf(os.Stdout, "You have connected to the database successfully\n")
 	return db
 }
+// This is a sample comment to demonstrate git workflow
